@@ -7,6 +7,14 @@
     ".": {
       "import": "./dist/index.js",
       "types": "./dist/index.d.ts"
+    },
+    "./core": {
+      "import": "./dist/skills/core/index.js",
+      "types": "./dist/skills/core/index.d.ts"
+    },
+    "./skills/*": {
+      "import": "./dist/skills/*/index.js",
+      "types": "./dist/skills/*/index.d.ts"
     }
   },
   "main": "./dist/index.js",
