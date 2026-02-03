@@ -1,0 +1,35 @@
+{
+  "name": "@blueclaw/skills",
+  "version": "0.1.0",
+  "description": "Professional skill registry for blueclaw-dockyard",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "blueclaw",
+    "skills",
+    "registry"
+  ],
+  "author": "Blueclaw AI",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
