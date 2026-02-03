@@ -1,5 +1,15 @@
+# Dependencies
 node_modules/
+
+# Build
 dist/
 *.tsbuildinfo
-.DS_Store
+
+# Logs
 *.log
+
+# OS
+.DS_Store
+.env.local
+.env.*.local
+

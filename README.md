@@ -1,93 +1,38 @@
 # blueclaw-skills
 
-Professional skill registry for blueclaw-dockyard.
+Professional skill registry for Blueclaw AI.
 
-## Features
+## Overview
 
-- **Type-safe**: Full TypeScript support with strict type checking
-- **Lightweight**: Zero runtime dependencies, only dev dependencies
-- **Validation**: Built-in skill and registry validation
-- **Extensible**: Easy to add new skills and categories
+Repository foundation for managing and validating AI agent skills. Built with TypeScript ESM, Node 20+, and zero runtime dependencies.
 
-## Installation
+## Getting Started
 
-```bash
-npm install @blueclaw/skills
-```
+### Prerequisites
 
-## Usage
+- Node.js 20+
+- npm or yarn
 
-### Create a skill
-
-```typescript
-import { createSkill, createRegistry } from '@blueclaw/skills';
-
-const analysisSkill = createSkill(
-  'analysis',
-  'Data Analysis',
-  'Analyze and interpret data patterns',
-  'analytics',
-  '1.0.0'
-);
-```
-
-### Validate a skill
-
-```typescript
-import { validateSkill } from '@blueclaw/skills';
-
-const result = validateSkill(mySkill);
-if (!result.valid) {
-  console.error('Validation errors:', result.errors);
-}
-```
-
-### Create a registry
-
-```typescript
-import { createRegistry, exampleSkills } from '@blueclaw/skills';
-
-const registry = createRegistry('1.0.0', exampleSkills);
-```
-
-### Validate a registry
-
-```typescript
-import { validateRegistry } from '@blueclaw/skills';
-
-const result = validateRegistry(myRegistry);
-if (!result.valid) {
-  console.error('Validation errors:', result.errors);
-}
-```
-
-## API
-
-### Types
-
-- `Skill`: Represents a single skill with id, name, description, category, and version
-- `SkillRegistry`: Contains a version and array of skills
-- `ValidationResult`: Result of validation with valid flag and error messages
-
-### Functions
-
-- `createSkill(id, name, description, category, version)`: Creates a new skill
-- `createRegistry(version, skills)`: Creates a new skill registry
-- `validateSkill(skill)`: Validates a skill object
-- `validateRegistry(registry)`: Validates a skill registry
-
-## Development
+### Installation
 
 ```bash
-# Build
-npm run build
-
-# Type check
-npm run typecheck
-
-# Watch mode
-npm run dev
+npm install
 ```
+
+### Development
+
+```bash
+npm run dev        # Watch mode
+npm run build      # Build TypeScript
+npm run typecheck  # Type check
+npm run lint       # Lint (placeholder)
+npm run test       # Tests (placeholder)
+```
+
+## Documentation
+
+- [Overview](./docs/overview.md) - Architecture and design
+- [Security](./docs/security.md) - Security guidelines
 
 ## License
 

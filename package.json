@@ -15,8 +15,10 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsc",
     "dev": "tsc --watch",
+    "build": "tsc",
+    "lint": "echo 'lint: placeholder'",
+    "test": "echo 'test: placeholder'",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [
